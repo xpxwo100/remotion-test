@@ -1,0 +1,21 @@
+{
+  "name": "remotion-test",
+  "version": "1.0.0",
+  "description": "鸡哥的视频项目 🎬",
+  "scripts": {
+    "create": "remotion create",
+    "dev": "remotion studio",
+    "build": "remotion render",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.0",
+    "@remotion/studio": "4.0.0",
+    "@remotion/zod": "4.0.0",
+    "zod": "3.22.0"
+  },
+  "overrides": {
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+}
